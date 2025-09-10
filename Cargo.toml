@@ -1,6 +1,6 @@
 [workspace]
 members = [
-  "benchmark/code",
+  #"benchmark/code",
   "dog",
   "examples/*",
 
@@ -25,7 +25,7 @@ fnv = "1.0.7"
 futures = "0.3.31"
 futures-timer = "3.0.3"
 hex_fmt = "0.3.0"
-libp2p = "0.55.0"
+libp2p = "0.56.0"
 libp2p-core = "0.43.0"
 prometheus-client = "0.22.3"
 quick-protobuf = "0.8.1"
